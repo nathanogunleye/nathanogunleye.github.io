@@ -1,8 +1,8 @@
-# main links (subpage top nav)
+# Top nav, shown on every page
 main:
-  - title: "Home"
-    url: /
   - title: "Apps"
-    url: /#projects
+    url: /#apps
+  - title: "About"
+    url: /#about
   - title: "Contact"
     url: /#contact

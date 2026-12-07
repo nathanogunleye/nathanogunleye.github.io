@@ -1,0 +1,45 @@
+# Apps shown on the home "departures board" and used to colour each app's pages.
+# `paths` = URL prefixes that belong to the app (its page, privacy policy, terms).
+# `status` shows in the board's right-hand column.
+- title: Livery
+  line: "#0f8b8d"
+  logo:
+  excerpt: "Bus hunting for enthusiasts, all across Great Britain"
+  url: /livery/
+  status: Coming soon
+  paths: [/livery/]
+- title: London Bus Hunter
+  line: "#d7263d"
+  logo: /assets/images/home/lbh_logo.png
+  excerpt: "Useful tool for bus enthusiasts in London"
+  url: /london-bus-hunter/
+  status: iOS · Android
+  paths: [/london-bus-hunter/, /london-hus-hunter/]
+- title: National Train Hunter
+  line: "#3a4fb4"
+  logo: /assets/images/home/nth_logo.png
+  excerpt: "Train times app for UK National Rail services"
+  url: /national-train-hunter/
+  status: Open source
+  paths: [/national-train-hunter/]
+- title: Karma Palace
+  line: "#7b3fa0"
+  logo: /assets/images/home/karma_palace_logo.png
+  excerpt: "The card game for real pros!"
+  url: /karma-palace/
+  status: iOS · Android
+  paths: [/karma-palace/]
+- title: I Spy Emoji
+  line: "#e59500"
+  logo: /assets/images/home/i_spy_emoji_logo.png
+  excerpt: "The ultimate emoji challenge!"
+  url: /i-spy-emoji/
+  status: iOS · Android
+  paths: [/i-spy-emoji/]
+- title: Savings Number Cruncher
+  line: "#2e9e5b"
+  logo: /assets/images/home/snc_logo.png
+  excerpt: "Simple, bare basic savings calculator"
+  url: /savings-number-cruncher/
+  status: Android
+  paths: [/savings-number-cruncher/]

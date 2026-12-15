@@ -7,7 +7,7 @@ excerpt: "Putting the 'fan' in bus fanatic, all across Great Britain"
 
 # Privacy Policy
 
-Last updated December 4, 2026
+Last updated December 15, 2026
 
 Thank you for choosing Livery. Livery is made by Nathan Ogunleye ("we," "us," or "our"), based in the United Kingdom. We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice or our practices with regard to your personal information, please contact us at [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com).
 
@@ -49,14 +49,11 @@ The purpose of this privacy notice is to explain, as clearly as possible, what i
 **Information collected automatically**
 
 - **Location.** If you allow it, the App uses your device's precise location while you are using it, to show where you are on the map and find nearby stops. Your location is sent to our servers to look up those stops; it is not stored with your account. You can turn this off at any time in your device's settings; the rest of the App keeps working.
-- **Device and usage information.** We collect information such as your device model, operating system, app version, language, IP address, an app instance identifier, which screens and features you use, and how the App performs. This helps us fix problems and decide what to improve.
+- **Device and usage information.** We collect information such as your device model, operating system, app version, language, IP address, an app instance identifier, and how the App performs. If you agree when the App asks (you can change your answer at any time in the App's Settings), we also collect which screens and features you use. This helps us fix problems and decide what to improve.
 - **Crash reports.** If the App crashes, we receive a report of what went wrong and the state of the device at the time.
 - **Push notification tokens.** If you allow notifications, we store a token for your device so we can send you alerts, and live journey updates if you start them.
-- **Advertising information.** The App shows ads from Google AdMob. Google may receive your IP address and device information to serve and measure ads. On iOS, we ask before allowing tracking; if you do not allow it, your device's advertising identifier is not shared.
 
-**Purchases**
-
-If you buy an upgrade in the App, the payment is handled entirely by the Apple App Store or Google Play. We receive confirmation that you made the purchase, but we never see or store your card or payment details.
+The App does not show ads, has no in-app purchases, and does not collect your device's advertising identifier.
 
 **Searches**
 
@@ -73,8 +70,7 @@ We use your information:
 - **To provide the App.** For example, to show nearby stops, live buses, and the alerts and history you have saved. (Performance of a contract.)
 - **To manage your account.** To sign you in and keep your saved data in sync across your devices. (Performance of a contract.)
 - **To send notifications.** To tell you when a vehicle you are tracking is out, and to send service updates you have asked for. (Consent, which you can withdraw in your device's settings.)
-- **To fix and improve the App.** Using crash reports, performance data, and usage statistics. (Legitimate interests.)
-- **To show ads.** To fund the free version of the App. (Legitimate interests, or consent where the law requires it.)
+- **To fix and improve the App.** Using crash reports and performance data (legitimate interests), and usage statistics if you agreed to share them (consent, which you can withdraw in the App's Settings).
 - **To respond to you.** When you contact us for support. (Legitimate interests.)
 - **To protect the App and comply with the law.** For example, to prevent abuse or respond to a valid legal request. (Legitimate interests and legal obligations.)
 
@@ -88,8 +84,8 @@ We do not sell your personal information.
 
 We share information with these service providers, who process it on our behalf or under their own terms:
 
-- **Google**, for sign-in, data storage, analytics, crash reporting, performance monitoring, push notifications, maps, and ads (Firebase, Google Maps, and AdMob). See [Google's Privacy Policy](https://policies.google.com/privacy).
-- **Apple**, for Sign in with Apple, push notifications, Live Activities, and App Store purchases. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+- **Google**, for sign-in, data storage, analytics, crash reporting, performance monitoring, push notifications, and maps (Firebase and Google Maps). See [Google's Privacy Policy](https://policies.google.com/privacy).
+- **Apple**, for Sign in with Apple, push notifications, and Live Activities. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 - **The OpenStreetMap Foundation**, for place search (Nominatim). See the [OpenStreetMap Foundation Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
 - **Our hosting provider**, which runs the servers behind the App.
 
@@ -101,9 +97,9 @@ Some of these providers process data outside the UK, including in the United Sta
 
 ## 4. Do we use cookies and other tracking technologies?
 
-**In Short:** The App does not use cookies, but it does use software development kits (SDKs) from Google for analytics and ads.
+**In Short:** The App does not use cookies or track you across other companies' apps and websites, but it does use software development kits (SDKs) from Google for analytics.
 
-The App uses SDKs from Google (Firebase and AdMob) that collect the device and usage information described above. On iOS, the App asks for your permission before allowing tracking across other companies' apps and websites, and you can change your choice at any time in Settings › Privacy & Security › Tracking.
+The App uses SDKs from Google (Firebase) that collect the device and usage information described above. They do not collect your device's advertising identifier, and the App does not link your information with other companies' data for advertising. Usage statistics are only collected if you agree when the App asks, and you can change your choice at any time in the App's Settings.
 
 This website is hosted on GitHub Pages, which may log your IP address for security purposes. See [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 

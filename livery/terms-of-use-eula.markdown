@@ -53,7 +53,7 @@ By using the Service, you may provide personal or usage data. You agree that we 
 
 ## 6. Purchases
 
-Any in-app purchase is processed by the Apple App Store or Google Play and is subject to their terms, including their refund policies. Purchases unlock features on the account or store account used to buy them.
+The App is free to use and has no in-app purchases.
 
 ---
 

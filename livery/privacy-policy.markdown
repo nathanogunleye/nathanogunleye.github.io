@@ -7,7 +7,7 @@ excerpt: "Putting the 'fan' in bus fanatic, all across Great Britain"
 
 # Privacy Policy
 
-Last updated December 4, 2026
+Last updated December 15, 2026
 
 Thank you for choosing Livery. Livery is made by Nathan Ogunleye ("we," "us," or "our"), based in the United Kingdom. We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice or our practices with regard to your personal information, please contact us at [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com).
 
@@ -155,9 +155,23 @@ If you are in the UK and believe we are processing your personal information unl
 
 ---
 
-## 9. How can you delete your account and data?
+## 9. How can you delete your account and data? {#delete-your-account}
 
-To delete your account and the data stored with it, email us at [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com) from the email address linked to your account (or tell us which Apple or Google account you signed in with). We will confirm once it is done. Signing out of the App does not delete your account.
+**In Short:** Email us and we will delete your account and everything stored with it.
+
+To delete your account, email us at [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com) from the email address linked to your account (or tell us which Apple or Google account you signed in with). We will confirm once it is done. Signing out of the App does not delete your account.
+
+When your account is deleted, we delete:
+
+- your saved stops, stations, routes, and vehicles
+- your recently viewed stops, routes, and vehicles
+- your home area and other areas
+- your alerts and the notifications we sent you
+- your quiet hours and other settings
+- any lock screen tracking you have running
+- your sign-in, so the account no longer exists
+
+We keep nothing tied to your account afterwards. Copies in our database backups are overwritten within 7 days.
 
 You can also clear individual favourites, alerts, and notifications in the App at any time.
 

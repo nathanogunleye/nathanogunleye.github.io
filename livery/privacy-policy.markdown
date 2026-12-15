@@ -157,7 +157,7 @@ If you are in the UK and believe we are processing your personal information unl
 
 ## 9. How can you delete your account and data? {#delete-your-account}
 
-**In Short:** Delete it in the App under More, on the web, or by emailing us. It happens straight away.
+**In Short:** Delete it in the App under More, on the web, or by emailing us. In the App and on the web it happens straight away.
 
 You can delete your account and everything stored with it in any of these ways:
 

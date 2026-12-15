@@ -157,9 +157,15 @@ If you are in the UK and believe we are processing your personal information unl
 
 ## 9. How can you delete your account and data? {#delete-your-account}
 
-**In Short:** Email us and we will delete your account and everything stored with it.
+**In Short:** Delete it in the App under More, on the web, or by emailing us. It happens straight away.
 
-To delete your account, email us at [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com) from the email address linked to your account (or tell us which Apple or Google account you signed in with). We will confirm once it is done. Signing out of the App does not delete your account.
+You can delete your account and everything stored with it in any of these ways:
+
+- **In the App:** open **More**, tap **Delete account**, and sign in again to confirm.
+- **On the web:** go to [transport-hunter-web-service-j7eh6.ondigitalocean.app/account/delete](https://transport-hunter-web-service-j7eh6.ondigitalocean.app/account/delete) and sign in with Google. If you signed in with Apple, use the App or email us.
+- **By email:** write to [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com) from the email address linked to your account (or tell us which Apple or Google account you signed in with), and we will delete it within 7 days and confirm once it is done.
+
+Deleting in the App or on the web happens immediately and can't be undone. Signing out of the App does not delete your account.
 
 When your account is deleted, we delete:
 

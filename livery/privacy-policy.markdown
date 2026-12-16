@@ -151,9 +151,29 @@ If you are in the UK and believe we are processing your personal information unl
 
 ---
 
-## 9. How can you delete your account and data?
+## 9. How can you delete your account and data? {#delete-your-account}
 
-To delete your account and the data stored with it, email us at [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com) from the email address linked to your account (or tell us which Apple or Google account you signed in with). We will confirm once it is done. Signing out of the App does not delete your account.
+**In Short:** Delete it in the App under Settings, on the web, or by emailing us. In the App and on the web it happens straight away.
+
+You can delete your account and everything stored with it in any of these ways:
+
+- **In the App:** open **More**, then **Settings**, tap **Delete account**, and sign in again to confirm.
+- **On the web:** go to [transport-hunter-web-service-j7eh6.ondigitalocean.app/account/delete](https://transport-hunter-web-service-j7eh6.ondigitalocean.app/account/delete) and sign in with Google. If you signed in with Apple, use the App or email us.
+- **By email:** write to [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com) from the email address linked to your account (or tell us which Apple or Google account you signed in with), and we will delete it within 7 days and confirm once it is done.
+
+Deleting in the App or on the web happens immediately and can't be undone. Signing out of the App does not delete your account.
+
+When your account is deleted, we delete:
+
+- your saved stops, stations, routes, and vehicles
+- your recently viewed stops, routes, and vehicles
+- your home area and other areas
+- your alerts and the notifications we sent you
+- your quiet hours and other settings
+- any lock screen tracking you have running
+- your sign-in, so the account no longer exists
+
+We keep nothing tied to your account afterwards. Copies in our database backups are overwritten within 7 days.
 
 You can also clear individual favourites, alerts, and notifications in the App at any time.
 

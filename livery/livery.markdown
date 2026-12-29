@@ -56,4 +56,4 @@ Transport for London, along with other open data sources.
 A: Livery is coming to iOS and Android.
 
 # Contact
-Please contact us by emailing [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com)
+Please contact us by emailing [liveryapp.uk@gmail.com](mailto:liveryapp.uk@gmail.com)

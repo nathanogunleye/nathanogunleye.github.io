@@ -5,7 +5,7 @@ permalink: /livery/terms-of-use-eula
 excerpt: "Putting the 'erm?' in terms"
 ---
 
-**Effective Date**: 04/12/2026
+**Effective Date**: 29/12/2026
 
 This **End User License Agreement** (the “Agreement”) is between you (“User” or “You”) and **Nathan Ogunleye** (“We”, “Us”, or “Our”) for the use of the **Livery** platform (the “Service” or “Software”). By accessing or using the Service, you agree to be bound by this Agreement.
 
@@ -53,7 +53,11 @@ By using the Service, you may provide personal or usage data. You agree that we 
 
 ## 6. Purchases
 
-The App is free to use and has no in-app purchases.
+The App is free to use and shows ads. You can make a one-off purchase in the App to remove them; the App shows the price before you buy.
+
+The purchase is processed by the Apple App Store or Google Play and is subject to their terms, including their refund policies. It belongs to the Apple Account or Google Account used to make it. You can restore it on your other devices that use the same account, but it does not carry over between Apple and Android devices.
+
+Nothing in this Agreement affects the rights that the law gives you as a consumer, including those for digital content you have paid for.
 
 ---
 

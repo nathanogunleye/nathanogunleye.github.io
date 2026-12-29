@@ -7,7 +7,7 @@ excerpt: "Putting the 'fan' in bus fanatic, all across Great Britain"
 
 # Privacy Policy
 
-Last updated December 15, 2026
+Last updated December 29, 2026
 
 Thank you for choosing Livery. Livery is made by Nathan Ogunleye ("we," "us," or "our"), based in the United Kingdom. We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice or our practices with regard to your personal information, please contact us at [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com).
 
@@ -24,7 +24,7 @@ The purpose of this privacy notice is to explain, as clearly as possible, what i
 1. What information do we collect?
 2. How do we use your information?
 3. Who do we share your information with?
-4. Do we use cookies and other tracking technologies?
+4. How do ads work, and do we use cookies or other tracking technologies?
 5. How do we handle your sign-in?
 6. How long do we keep your information?
 7. How do we keep your information safe?
@@ -38,7 +38,7 @@ The purpose of this privacy notice is to explain, as clearly as possible, what i
 
 ## 1. What information do we collect?
 
-**In Short:** We collect the information you give us when you sign in and save things in the App, your location if you allow it, and technical information about how the App runs.
+**In Short:** We collect the information you give us when you sign in and save things in the App, your location if you allow it, and technical information about how the App runs. Google collects some information to show the App's ads.
 
 **Information you give us**
 
@@ -52,8 +52,11 @@ The purpose of this privacy notice is to explain, as clearly as possible, what i
 - **Device and usage information.** We collect information such as your device model, operating system, app version, language, IP address, an app instance identifier, and how the App performs. If you agree when the App asks (you can change your answer at any time in the App's Settings), we also collect which screens and features you use. This helps us fix problems and decide what to improve.
 - **Crash reports.** If the App crashes, we receive a report of what went wrong and the state of the device at the time.
 - **Push notification tokens.** If you allow notifications, we store a token for your device so we can send you alerts, and live journey updates if you start them.
+- **Ads.** The App shows a few ads from Google AdMob, unless you have paid to remove them. Google's ads software collects your IP address (which shows roughly where you are), information about your device and the App, which ads you see and tap, how the ads and the App perform, and identifiers that it creates itself. It does not collect your device's advertising identifier, and we do not give it your precise location, your name, your email address, or anything you have saved in the App. Section 4 explains how this information is used and what you can choose.
 
-The App does not show ads, has no in-app purchases, and does not collect your device's advertising identifier.
+**Purchases**
+
+If you pay to remove the ads, the payment is handled entirely by the Apple App Store or Google Play. The App asks the store whether you have made the purchase and keeps a note of the answer on your device. We never see your card or payment details.
 
 **Searches**
 
@@ -71,6 +74,8 @@ We use your information:
 - **To manage your account.** To sign you in and keep your saved data in sync across your devices. (Performance of a contract.)
 - **To send notifications.** To tell you when a vehicle you are tracking is out, and to send service updates you have asked for. (Consent, which you can withdraw in your device's settings.)
 - **To fix and improve the App.** Using crash reports and performance data (legitimate interests), and usage statistics if you agreed to share them (consent, which you can withdraw in the App's Settings).
+- **To show ads.** Ads help to pay for the App. (Your consent, where the law requires us to ask for it, which you can withdraw in the App's Settings. Otherwise, and for the limited ads that you may still see if you say no, legitimate interests.)
+- **To remove ads.** If you have paid for that. (Performance of a contract.)
 - **To respond to you.** When you contact us for support. (Legitimate interests.)
 - **To protect the App and comply with the law.** For example, to prevent abuse or respond to a valid legal request. (Legitimate interests and legal obligations.)
 
@@ -80,14 +85,16 @@ We do not sell your personal information.
 
 ## 3. Who do we share your information with?
 
-**In Short:** Only with the service providers that help us run the App, and where the law requires it.
+**In Short:** Only with the companies that help us run the App, including for its ads, and where the law requires it.
 
 We share information with these service providers, who process it on our behalf or under their own terms:
 
-- **Google**, for sign-in, data storage, analytics, crash reporting, performance monitoring, push notifications, and maps (Firebase and Google Maps). See [Google's Privacy Policy](https://policies.google.com/privacy).
-- **Apple**, for Sign in with Apple, push notifications, and Live Activities. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+- **Google**, for sign-in, data storage, analytics, crash reporting, performance monitoring, push notifications, maps, ads, and purchases on Android (Firebase, Google Maps, AdMob, and Google Play). See [Google's Privacy Policy](https://policies.google.com/privacy) and [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+- **Apple**, for Sign in with Apple, push notifications, Live Activities, and App Store purchases. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 - **The OpenStreetMap Foundation**, for place search (Nominatim). See the [OpenStreetMap Foundation Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
 - **Our hosting provider**, which runs the servers behind the App.
+
+The companies that Google works with to choose, show, and measure ads may also receive some of the information about ads. Where the App asks for your consent to ads, that message lists them.
 
 We may also disclose information if we are required to by law, to protect our rights or the safety of others, or as part of a sale or transfer of the App.
 
@@ -95,11 +102,17 @@ Some of these providers process data outside the UK, including in the United Sta
 
 ---
 
-## 4. Do we use cookies and other tracking technologies?
+## 4. How do ads work, and do we use cookies or other tracking technologies?
 
-**In Short:** The App does not use cookies or track you across other companies' apps and websites, but it does use software development kits (SDKs) from Google for analytics.
+**In Short:** The App shows ads that are not personalised. It does not use cookies or track you across other companies' apps and websites, but it does use software development kits (SDKs) from Google for analytics and ads.
 
-The App uses SDKs from Google (Firebase) that collect the device and usage information described above. They do not collect your device's advertising identifier, and the App does not link your information with other companies' data for advertising. Usage statistics are only collected if you agree when the App asks, and you can change your choice at any time in the App's Settings.
+The App uses SDKs from Google (Firebase and AdMob) that collect the information described above and store some information on your device. They do not collect your device's advertising identifier, and the App does not link your information with other companies' data for advertising. Usage statistics are only collected if you agree when the App asks, and you can change your choice at any time in the App's Settings.
+
+**Ads.** We only ask Google for ads that are not personalised. They are chosen by things such as the app you are using and roughly where you are, not by what you have done in the past. Google also uses the information it collects to limit how often you see the same ad, to measure ads, and to prevent fraud.
+
+**Your choice about ads.** Where the law requires it, as in the UK and the EEA, the App asks for your consent before it shows you the first ad. If you say no, you may still see what Google calls limited ads. For those it uses less: mainly your IP address, to deliver the ad, and information stored on your device to detect fraud. You can change your answer at any time in the App: open **More**, then **Settings**, and tap **Ad choices**.
+
+Once you have paid to remove ads, the App stops asking Google for them.
 
 This website is hosted on GitHub Pages, which may log your IP address for security purposes. See [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
@@ -121,7 +134,7 @@ We do not control how Google or Apple use your information. Please review their 
 
 We keep your account information and saved data for as long as you have an account. When you delete your account, we delete this data, or anonymise it where deletion is not possible (for example, in backups, which are overwritten over time).
 
-Analytics and crash data are kept by Google according to their retention settings, and are not linked to your name or email address.
+Analytics and crash data are kept by Google according to their retention settings, and are not linked to your name or email address. Google keeps information about ads as its own privacy policy describes, and the App Store or Google Play keeps the record of anything you have bought.
 
 ---
 
@@ -175,13 +188,15 @@ When your account is deleted, we delete:
 
 We keep nothing tied to your account afterwards. Copies in our database backups are overwritten within 7 days.
 
+If you have paid to remove ads, that purchase belongs to your Apple Account or Google Account, not to your account in the App. Deleting your account does not undo it.
+
 You can also clear individual favourites, alerts, and notifications in the App at any time.
 
 ---
 
 ## 10. Do we collect information from children?
 
-The App is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child under 13 has given us personal information, please contact us and we will delete it.
+The App is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child under 13 has given us personal information, please contact us and we will delete it. We only ask Google for ads that are suitable for all audiences.
 
 ---
 

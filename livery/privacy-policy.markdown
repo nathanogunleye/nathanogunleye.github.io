@@ -60,7 +60,7 @@ If you pay for Livery Pro, as a subscription or once, the payment is handled ent
 
 **Searches**
 
-When you search for a place, the text you type is sent to OpenStreetMap's Nominatim service to find matching places. When you search for a route, stop, station, or vehicle, it is sent to our servers, which answer and do not store it.
+When you search for a place, route, stop, station, or vehicle, the text you type is sent to our servers, which answer and do not store it.
 
 ---
 
@@ -91,7 +91,6 @@ We share information with these service providers, who process it on our behalf 
 
 - **Google**, for sign-in, data storage, analytics, crash reporting, performance monitoring, push notifications, maps, ads, and purchases on Android (Firebase, Google Maps, AdMob, and Google Play). See [Google's Privacy Policy](https://policies.google.com/privacy) and [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 - **Apple**, for Sign in with Apple, push notifications, Live Activities, and App Store purchases. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
-- **The OpenStreetMap Foundation**, for place search (Nominatim). See the [OpenStreetMap Foundation Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
 - **Our hosting provider**, which runs the servers behind the App.
 
 The companies that Google works with to choose, show, and measure ads may also receive some of the information about ads. Where the App asks for your consent to ads, that message lists them.

@@ -43,13 +43,13 @@ The purpose of this privacy notice is to explain, as clearly as possible, what i
 **Information you give us**
 
 - **Account information.** If you sign in with Google or Apple, we receive your name, email address, and an account identifier from that provider. If you use Apple's "Hide My Email", we receive a private relay address instead of your real one.
-- **What you save in the App.** When you are signed in, we store your favourite stops, the stops, routes, and vehicles you have viewed, the vehicle alerts you set up, and the notifications we send you, so they are there on any device you sign in on.
+- **What you save in the App.** When you are signed in, we store the stops, stations, routes, and vehicles you have saved, the ones you have viewed, your home area and other areas, the alerts you set up, your quiet hours, and the notifications we send you, so they are there on any device you sign in on.
 - **Messages to us.** If you email us, we receive your email address and whatever you include in your message.
 
 **Information collected automatically**
 
-- **Location.** If you allow it, the App uses your device's precise location while you are using it, to show where you are on the map and find nearby stops. Your location is sent to our servers to look up those stops; it is not stored with your account. You can turn this off at any time in your device's settings; the rest of the App keeps working.
-- **Device and usage information.** We collect information such as your device model, operating system, app version, language, IP address, an app instance identifier, and how the App performs. If you agree when the App asks (you can change your answer at any time in the App's Settings), we also collect which screens and features you use. This helps us fix problems and decide what to improve.
+- **Location.** If you allow it, the App uses your device's precise location while you are using it, to show where you are on the map and what is near you, such as stops, stations, and rare buses. Your location is sent to our servers to look those up, and we do not store it, with one exception: if you are signed in and set your home area or another area to where you are, we store that place with your account as the middle of the area, until you remove the area or delete your account. You can turn location off at any time in your device's settings; the rest of the App keeps working.
+- **Device and usage information.** We collect information such as your device model, operating system, app version, language, IP address, an app instance identifier, and how the App performs. If you agree when the App asks (you can change your answer at any time in the App's Settings), we also collect which screens and features you use and what you search for in the App. This helps us fix problems and decide what to improve.
 - **Crash reports.** If the App crashes, we receive a report of what went wrong and the state of the device at the time.
 - **Push notification tokens.** If you allow notifications, we store a token for your device so we can send you alerts, and live journey updates if you start them.
 - **Ads.** The App shows a few ads from Google AdMob, unless you have Livery Pro. Google's ads software collects your IP address (which shows roughly where you are), information about your device and the App, which ads you see and tap, how the ads and the App perform, and identifiers that it creates itself. It does not collect your device's advertising identifier, and we do not give it your precise location, your name, your email address, or anything you have saved in the App. Section 4 explains how this information is used and what you can choose.
@@ -60,7 +60,7 @@ If you pay for Livery Pro, as a subscription or once, the payment is handled ent
 
 **Searches**
 
-When you search for a place, the text you type is sent to OpenStreetMap's Nominatim service to find matching places.
+When you search for a place, the text you type is sent to OpenStreetMap's Nominatim service to find matching places. When you search for a route, stop, station, or vehicle, it is sent to our servers, which answer and do not store it.
 
 ---
 

@@ -52,11 +52,11 @@ The purpose of this privacy notice is to explain, as clearly as possible, what i
 - **Device and usage information.** We collect information such as your device model, operating system, app version, language, IP address, an app instance identifier, and how the App performs. If you agree when the App asks (you can change your answer at any time in the App's Settings), we also collect which screens and features you use. This helps us fix problems and decide what to improve.
 - **Crash reports.** If the App crashes, we receive a report of what went wrong and the state of the device at the time.
 - **Push notification tokens.** If you allow notifications, we store a token for your device so we can send you alerts, and live journey updates if you start them.
-- **Ads.** The App shows a few ads from Google AdMob, unless you have paid to remove them. Google's ads software collects your IP address (which shows roughly where you are), information about your device and the App, which ads you see and tap, how the ads and the App perform, and identifiers that it creates itself. It does not collect your device's advertising identifier, and we do not give it your precise location, your name, your email address, or anything you have saved in the App. Section 4 explains how this information is used and what you can choose.
+- **Ads.** The App shows a few ads from Google AdMob, unless you have Livery Pro. Google's ads software collects your IP address (which shows roughly where you are), information about your device and the App, which ads you see and tap, how the ads and the App perform, and identifiers that it creates itself. It does not collect your device's advertising identifier, and we do not give it your precise location, your name, your email address, or anything you have saved in the App. Section 4 explains how this information is used and what you can choose.
 
 **Purchases**
 
-If you pay to remove the ads, the payment is handled entirely by the Apple App Store or Google Play. The App asks the store whether you have made the purchase and keeps a note of the answer on your device. We never see your card or payment details.
+If you pay for Livery Pro, as a subscription or once, the payment is handled entirely by the Apple App Store or Google Play. The App asks the store whether you have paid and keeps a note of the answer on your device; it does not send that answer to our servers. The stores give us reports of what was sold, which can include an order number and the town, postcode, and country of the buyer. We never see your card or payment details.
 
 **Searches**
 
@@ -75,7 +75,7 @@ We use your information:
 - **To send notifications.** To tell you when a vehicle you are tracking is out, and to send service updates you have asked for. (Consent, which you can withdraw in your device's settings.)
 - **To fix and improve the App.** Using crash reports and performance data (legitimate interests), and usage statistics if you agreed to share them (consent, which you can withdraw in the App's Settings).
 - **To show ads.** Ads help to pay for the App. (Your consent, where the law requires us to ask for it, which you can withdraw in the App's Settings. Otherwise, and for the limited ads that you may still see if you say no, legitimate interests.)
-- **To remove ads.** If you have paid for that. (Performance of a contract.)
+- **To give you Livery Pro.** If you have paid for it, and to keep the records of sales that tax law asks for. (Performance of a contract and legal obligations.)
 - **To respond to you.** When you contact us for support. (Legitimate interests.)
 - **To protect the App and comply with the law.** For example, to prevent abuse or respond to a valid legal request. (Legitimate interests and legal obligations.)
 
@@ -112,7 +112,7 @@ The App uses SDKs from Google (Firebase and AdMob) that collect the information 
 
 **Your choice about ads.** Where the law requires it, as in the UK and the EEA, the App asks for your consent before it shows you the first ad. If you say no, you may still see what Google calls limited ads. For those it uses less: mainly your IP address, to deliver the ad, and information stored on your device to detect fraud. You can change your answer at any time in the App: open **More**, then **Settings**, and tap **Ad choices**.
 
-Once you have paid to remove ads, the App stops asking Google for them.
+If you have Livery Pro, the App does not ask Google for ads.
 
 This website is hosted on GitHub Pages, which may log your IP address for security purposes. See [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
@@ -188,7 +188,7 @@ When your account is deleted, we delete:
 
 We keep nothing tied to your account afterwards. Copies in our database backups are overwritten within 7 days.
 
-If you have paid to remove ads, that purchase belongs to your Apple Account or Google Account, not to your account in the App. Deleting your account does not undo it.
+If you have paid for Livery Pro, it belongs to your Apple Account or Google Account, not to your account in the App. Deleting your account does not end it: a subscription goes on, and you go on paying for it, until you [cancel it in the App Store](https://apps.apple.com/account/subscriptions) or [in Google Play](https://play.google.com/store/account/subscriptions).
 
 You can also clear individual favourites, alerts, and notifications in the App at any time.
 

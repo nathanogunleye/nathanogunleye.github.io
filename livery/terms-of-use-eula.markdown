@@ -51,19 +51,36 @@ By using the Service, you may provide personal or usage data. You agree that we 
 
 ---
 
-## 6. Purchases
+## 6. Livery Pro
 
-The App is free to use and shows ads. You can make a one-off purchase in the App to remove them; the App shows the price before you buy.
+The Livery app (the "App") is free to use and shows ads. **Livery Pro** is an optional paid upgrade. It removes the ads and adds the other features listed on the Livery Pro page in the App, which you can find under **More**, then **Settings**.
 
-The purchase is processed by the Apple App Store or Google Play and is subject to their terms, including their refund policies. It belongs to the Apple Account or Google Account used to make it. You can restore it on your other devices that use the same account, but it does not carry over between Apple and Android devices.
+**What you pay.** You can pay by the month, by the year, or once. All three give you the same features, and the App shows the price before you pay.
 
-Nothing in this Agreement affects the rights that the law gives you as a consumer, including those for digital content you have paid for.
+- A monthly or yearly subscription renews automatically, for another month or another year, until you cancel it. The least you can pay is the price of one month or one year.
+- The one-off payment never renews. It gives you Livery Pro for as long as we offer the App.
+
+**How you pay.** You pay through the Apple App Store or Google Play, and their terms apply to your purchase as well. They may charge you for the next month or year up to 24 hours before it starts.
+
+**How to cancel.** You can cancel a subscription at any time in the App Store or Google Play. The Livery Pro page in the App has a button that takes you there. Cancel at least 24 hours before the subscription renews, or you may be charged for another month or year. You keep Livery Pro until the end of the time you have paid for. Deleting the App, or your account in it, does not cancel a subscription.
+
+**If you change your mind.** If you are in the UK and subscribe through the App Store, you can change your mind within 14 days of subscribing, and within 14 days of each renewal of a yearly subscription. In your Apple Account, open **Purchase History**, choose the subscription, and choose **Withdraw Transaction**. After a renewal, Apple may keep the part of the price for the days you have already had. In all other cases, including purchases on Google Play and the one-off payment, the store's own refund rules apply.
+
+**If the price goes up.** The store will tell you before a higher price applies to your subscription, so that you can cancel first. In the UK it does so at least 30 days before.
+
+**Where it works.** Livery Pro belongs to the Apple Account or Google Account that paid for it, and works on the phones and tablets that use that account. It does not carry over between Apple and Android devices. The App needs an internet connection, and the version of iOS, iPadOS, or Android given on its page in the store.
+
+**If something is wrong.** Email us at londonbushunter@gmail.com and we will try to put it right. Nothing in this Agreement affects the rights that the law gives you as a consumer, including your rights when digital content or a service that you have paid for is faulty. In the UK, [Citizens Advice](https://www.citizensadvice.org.uk/consumer/) can tell you more about them.
 
 ---
 
 ## 7. Termination
 
-We may terminate or suspend your access to the Service at any time without prior notice, for any reason, including if you violate any terms of this Agreement. Upon termination, all rights granted to you under this Agreement will immediately cease.
+We may terminate or suspend your access to the Service at any time without prior notice if you violate any terms of this Agreement.
+
+We may also stop offering the Service for other reasons. If you have a Livery Pro subscription, we will tell you at least 30 days before, in the App or on this page, and you will get a refund for any time that you have paid for and cannot use.
+
+Upon termination, all rights granted to you under this Agreement will immediately cease.
 
 ---
 
@@ -96,7 +113,9 @@ If you downloaded the Service from the Apple App Store:
 
 ## 11. Changes to the Agreement
 
-We reserve the right to modify or update this Agreement at any time. Any changes will be effective immediately upon posting the updated Agreement on the Service. Your continued use of the Service after the changes are posted constitutes your acceptance of the new terms.
+We reserve the right to modify or update this Agreement at any time. Any changes will be effective immediately upon posting the updated Agreement on this page. Your continued use of the Service after the changes are posted constitutes your acceptance of the new terms.
+
+If you have a Livery Pro subscription, a change that puts you at a disadvantage will only apply to you 30 days after we tell you about it, in the App or on this page, so that you can cancel first.
 
 ---
 

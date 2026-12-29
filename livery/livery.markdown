@@ -11,8 +11,8 @@ actions:
   - label: "Terms of Use (EULA)"
     url: "/livery/terms-of-use-eula"
 ---
-Livery is a bus hunting app for enthusiasts, covering every local bus
-service in Great Britain, London included. It's the big sibling of
+Livery is a bus hunting app for enthusiasts, covering local buses
+across Great Britain, London included. It's the big sibling of
 [London Bus Hunter](/london-bus-hunter/).
 
 # Background

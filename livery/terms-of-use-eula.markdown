@@ -70,7 +70,7 @@ The Livery app (the "App") is free to use and shows ads. **Livery Pro** is an op
 
 **Where it works.** Livery Pro belongs to the Apple Account or Google Account that paid for it, and works on the phones and tablets that use that account. It does not carry over between Apple and Android devices. The App needs an internet connection, and the version of iOS, iPadOS, or Android given on its page in the store.
 
-**If something is wrong.** Email us at londonbushunter@gmail.com and we will try to put it right. Nothing in this Agreement affects the rights that the law gives you as a consumer, including your rights when digital content or a service that you have paid for is faulty. In the UK, [Citizens Advice](https://www.citizensadvice.org.uk/consumer/) can tell you more about them.
+**If something is wrong.** Email us at liveryapp.uk@gmail.com and we will try to put it right. Nothing in this Agreement affects the rights that the law gives you as a consumer, including your rights when digital content or a service that you have paid for is faulty. In the UK, [Citizens Advice](https://www.citizensadvice.org.uk/consumer/) can tell you more about them.
 
 ---
 
@@ -128,7 +128,9 @@ This Agreement shall be governed by and construed in accordance with the laws of
 ## 13. Contact Information
 
 If you have any questions or concerns about this Agreement, please contact us at:
-**Email**: londonbushunter@gmail.com
+
+**Name**: Nathan Ogunleye<br>
+**Email**: liveryapp.uk@gmail.com
 
 ---
 

@@ -9,7 +9,7 @@ excerpt: "Putting the 'fan' in bus fanatic, all across Great Britain"
 
 Last updated December 29, 2026
 
-Thank you for choosing Livery. Livery is made by Nathan Ogunleye ("we," "us," or "our"), based in the United Kingdom. We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice or our practices with regard to your personal information, please contact us at [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com).
+Thank you for choosing Livery. Livery is made by Nathan Ogunleye ("we," "us," or "our"), based in the United Kingdom. We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice or our practices with regard to your personal information, please contact us at [liveryapp.uk@gmail.com](mailto:liveryapp.uk@gmail.com).
 
 This privacy notice describes how we use your information when you:
 
@@ -158,7 +158,7 @@ Depending on where you live, you may have the right to:
 - Receive it in a portable format
 - Withdraw your consent at any time, where we rely on consent
 
-To make a request, email us at [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com). We will respond in accordance with applicable data protection laws.
+To make a request, email us at [liveryapp.uk@gmail.com](mailto:liveryapp.uk@gmail.com). We will respond in accordance with applicable data protection laws.
 
 If you are in the UK and believe we are processing your personal information unlawfully, you can complain to the Information Commissioner's Office at [ico.org.uk](https://ico.org.uk). If you are in the EEA, you can complain to your [local data protection authority](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en).
 
@@ -172,7 +172,7 @@ You can delete your account and everything stored with it in any of these ways:
 
 - **In the App:** open **More**, then **Settings**, tap **Delete account**, and sign in again to confirm.
 - **On the web:** go to [transport-hunter-web-service-j7eh6.ondigitalocean.app/account/delete](https://transport-hunter-web-service-j7eh6.ondigitalocean.app/account/delete) and sign in with Google. If you signed in with Apple, use the App or email us.
-- **By email:** write to [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com) from the email address linked to your account (or tell us which Apple or Google account you signed in with), and we will delete it within 7 days and confirm once it is done.
+- **By email:** write to [liveryapp.uk@gmail.com](mailto:liveryapp.uk@gmail.com) from the email address linked to your account (or tell us which Apple or Google account you signed in with), and we will delete it within 7 days and confirm once it is done.
 
 Deleting in the App or on the web happens immediately and can't be undone. Signing out of the App does not delete your account.
 
@@ -210,4 +210,4 @@ We may update this privacy notice from time to time. The updated version will be
 
 ## 12. How can you contact us about this notice?
 
-If you have questions or comments about this notice, you may email us at [londonbushunter@gmail.com](mailto:londonbushunter@gmail.com).
+If you have questions or comments about this notice, you may email us at [liveryapp.uk@gmail.com](mailto:liveryapp.uk@gmail.com).

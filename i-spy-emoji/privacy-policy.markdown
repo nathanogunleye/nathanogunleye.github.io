@@ -12,7 +12,7 @@ actions:
 
 # Privacy Policy for I Spy Emoji
 
-**Effective date:** 26 December 2026
+**Effective date:** 31 December 2026
 
 I Spy Emoji is a mobile game made by Nathan Ogunleye and published as Games By Us ("we", "us"). This policy says what data the game collects on Android, iPhone and iPad, why, who gets it, and what you can do about it.
 
@@ -33,7 +33,7 @@ Anyone can see this data. We use it to run the leaderboard. Your player name sta
 
 ### Ads
 
-The game shows ads from Google AdMob. Google's ad software starts when you open the game, and it collects:
+The game shows ads from Google AdMob. Google's ad software starts when you open the game. Where the law asks for it, such as in the UK and EU, a form from Google first asks what you allow (from version 0.88 of the game). The software collects:
 
 - your IP address, which shows roughly where you are
 - device identifiers, including the advertising ID on Android
@@ -83,7 +83,7 @@ We only work with companies that protect your data at least as well as this poli
 
 - **Usage data and crash reports:** turn off Analytics in the game's Settings.
 - **Player name:** change it in Settings, and it changes on the leaderboard too.
-- **Ads:** on Android, you can reset or delete your advertising ID in your device's settings. You'll still see ads.
+- **Ads:** if Google's form asked you about ads, you can change your answer under Ad privacy in the game's Settings. On Android, you can reset or delete your advertising ID in your device's settings. You'll still see ads.
 - **Delete your data:** email us the player name shown in Settings and your best scores, so that we can find the right ones. We'll delete your scores and player ID within one month. If you keep playing, new best scores are saved again. Deleting the game from your device doesn't delete your scores.
 
 Usage data and crash reports carry only a random ID, so we can't tell which are yours. They're deleted after the times above.
@@ -93,6 +93,7 @@ You can also ask for a copy of your data, or ask us to correct it or stop using 
 ## Our legal reasons in the UK and EU
 
 - **Usage data and crash reports:** your consent.
+- **Ads:** your consent, where Google's form asks for it.
 - **The leaderboard and keeping the game running:** our legitimate interest in running a fair game that works.
 
 ## Children

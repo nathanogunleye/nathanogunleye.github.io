@@ -120,4 +120,11 @@ The law of England and Wales applies to these terms. If you live somewhere else,
 
 ## Contact
 
-Nathan Ogunleye, Games By Us, United Kingdom: [nathanodong@gmail.com](mailto:nathanodong@gmail.com)
+Nathan Ogunleye, Games By Us<br>
+167-169 Great Portland Street<br>
+5th Floor<br>
+London<br>
+W1W 5PF<br>
+United Kingdom
+
+Email: [nathanodong@gmail.com](mailto:nathanodong@gmail.com)

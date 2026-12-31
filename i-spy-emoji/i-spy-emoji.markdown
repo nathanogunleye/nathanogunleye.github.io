@@ -10,6 +10,8 @@ actions:
     url: "https://play.google.com/store/apps/details?id=com.nathanodong.i_spy_emoji"
   - label: "Privacy Policy"
     url: "/i-spy-emoji/privacy-policy"
+  - label: "Terms of Service"
+    url: "/i-spy-emoji/terms-of-service"
 gallery:
   - url: assets/images/i-spy-emoji/splash_screen.png
     image_path: assets/images/i-spy-emoji/splash_screen.png
@@ -55,7 +57,7 @@ I Spy Emoji is a fun and interactive app designed to challenge your emoji knowle
 ## Why You'll Love It
 - **Engaging and Educational**: Improve your attention to detail while having fun.
 - **Beautiful Graphics**: Enjoy vibrant and detailed emoji-packed scenes.
-- **Completely Free**: Play for free with optional in-app purchases for additional features.
+- **Completely Free**: Play for free, with no in-app purchases.
 
 ## How to Get Started
 1. **Download the App**: Available on the [App Store](https://apps.apple.com/us/app/i-spy-emoji/id1624351508) and [Google Play Store](https://play.google.com/store/apps/details?id=com.nathanodong.i_spy_emoji).

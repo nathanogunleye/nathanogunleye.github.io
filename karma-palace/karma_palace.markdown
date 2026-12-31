@@ -10,6 +10,8 @@ actions:
     url: "https://play.google.com/store/apps/details?id=com.nathanodong.karma_palace"
   - label: "Privacy Policy"
     url: "/karma-palace/privacy-policy"
+  - label: "Terms of Service"
+    url: "/karma-palace/terms-of-service"
 gallery:
   - url: assets/images/karma-palace/home_screen.png
     image_path: assets/images/karma-palace/home_screen.png

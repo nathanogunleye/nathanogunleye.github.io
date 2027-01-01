@@ -34,6 +34,13 @@ layout: default
                 {% endfor %}
             </div>
             {% endif %}
+            {% if page.socials %}
+            <ul class="actions actions-socials" aria-label="{{ page.title }} on social media">
+                {% for social in page.socials %}
+                <li><a class="btn btn-icon" href="{{ social.url }}">{% include icons/{{ social.icon }}.svg %} {{ social.label }}</a></li>
+                {% endfor %}
+            </ul>
+            {% endif %}
         </div>
     </div>
     <article class="wrap prose">

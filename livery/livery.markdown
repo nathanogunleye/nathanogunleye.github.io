@@ -10,6 +10,13 @@ actions:
     url: "/livery/privacy-policy"
   - label: "Terms of Use (EULA)"
     url: "/livery/terms-of-use-eula"
+socials:
+  - label: "Instagram"
+    icon: instagram
+    url: "https://www.instagram.com/livery_app/"
+  - label: "TikTok"
+    icon: tiktok
+    url: "https://www.tiktok.com/@livery_app"
 ---
 Livery is a bus hunting app for enthusiasts, covering local buses
 across Great Britain, London included. It's the big sibling of
